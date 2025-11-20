@@ -1,0 +1,12 @@
+# Папки сборки
+bin/
+obj/
+Debug/
+Release/
+
+# VS файлы
+.vs/
+*.user
+*.suo
+*.userprefs
+*.log
